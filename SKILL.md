@@ -1,6 +1,6 @@
 ---
 name: master-presentation
-version: 1.0.0
+version: 1.1.0
 description: >-
   Synthesizes best practices from Reveal.js, Slidev, Impress.js, Presenton,
   Slide-Wright, and PPTAgent to create high-craft, anti-slop presentations.
@@ -23,7 +23,7 @@ Create high-impact, visually diverse, and interactive presentations by combining
 1. **Determine Output Format**:
    - **Interactive Web Deck (`.html`)** — Default when the user asks for an *interactive* presentation, web slides, live timers, clickable diagrams, or browser viewing.
    - **Editable PowerPoint (`.pptx`)** — When the user explicitly asks for `.pptx`, PowerPoint, or offline slide editing.
-   - **Cinematic Image-Native Deck (Nano Banana / `image-generator`)** — When the user asks for movie-grade lighting, NotebookLM-style poster slides, or rendering titles and text directly inside the artwork, then packaging into `.html` + `.pptx`.
+   - **Cinematic Image-Native Deck & Million-Dollar Poster (Nano Banana / `image-generator`)** — When the user asks for movie-grade lighting, editorial/IMAX poster slides, or rendering titles and SEO-rich text directly inside the artwork, then optionally packaging into `.html` + `.pptx`.
    - **Dual Output** — Offer both when appropriate.
 
 2. **Analyze Source & Build an Outline**:
@@ -77,10 +77,11 @@ Read [pptx-quality-checklist.md](./references/pptx-quality-checklist.md) before 
 - Generate via `python-pptx` in a scratch script and save the `.pptx` to the workspace.
 - Use 16:9 widescreen (`13.333 × 7.5 in`), consistent header/footer bars, and native PowerPoint shapes so every element remains editable.
 
-### Option C: Cinematic Image-Native Deck (Nano Banana / `image-generator`)
+### Option C: Cinematic Image-Native Deck & Million-Dollar Poster (Nano Banana / `image-generator`)
 Read [cinematic-image-blueprint.md](./references/cinematic-image-blueprint.md) before invoking `image-generator`.
-- Use `image-generator` subagents to render 16:9 widescreen slides with **dramatic cinematic lighting**, **generous negative space**, **no dashboard boxes**, and **Traditional Chinese/target-language titles and concise key points rendered directly inside the image**.
-- Generate in small parallel batches (3–4 at a time) to avoid `429` rate limits, copy the saved `.jpg` files into a workspace `slides_nano/` folder, and package them into both an interactive 16:9 HTML viewer (`O` overview, `S` speaker notes, `F` fullscreen) and a full-bleed `.pptx`.
+- Use `image-generator` subagents to render 16:9 widescreen slides or keynote posters with **IMAX-grade dual-tone rim lighting**, **3D metallic hero typography**, **no flat speaker lineups (use layered cinematic depth while 100% preserving real faces)**, **no dashboard boxes**, and **SEO-driven high-CTR Traditional Chinese/target-language hooks + titles rendered directly inside the artwork**.
+- Inspect every generated image via `read_file` to ensure crisp, typo-free text and genuine million-dollar visual impact before delivery.
+- For multi-slide decks, generate in small parallel batches (3–4 at a time) to avoid `429` rate limits, copy the saved `.jpg` files into a workspace `slides_nano/` folder, and package them into both an interactive 16:9 HTML viewer (`O` overview, `S` speaker notes, `F` fullscreen) and a full-bleed `.pptx`.
 
 ---
 
