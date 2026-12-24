@@ -29,10 +29,10 @@ def check_pptx(path):
                 continue
             for para in shp.text_frame.paragraphs:
                 for run in para.runs:
-                    if run.font.size is not None and run.font.size < Pt(10):
+                    if run.font.size is not None and run.font.size < Pt(14):
                         small += 1
     if small:
-        errors.append(f"{small} text runs smaller than 10pt (body must be >= 14pt)")
+        errors.append(f"{small} text runs smaller than 14pt (body must be >= 14pt)")
     return errors
 
 

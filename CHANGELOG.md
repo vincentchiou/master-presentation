@@ -1,5 +1,8 @@
 # Changelog / 更新日誌
 
+## [v1.1.1] - 2026-12-24
+- **考卷補漏（`verify_deck.py`）**：將 PPTX 字體下限檢查從 `10pt` 提升至 `14pt`，與規格書完全對齊。
+
 所有關於 `master-presentation` 的重要變更皆記錄於此。
 
 ---
